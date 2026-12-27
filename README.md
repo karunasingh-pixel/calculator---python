@@ -1,4 +1,4 @@
-# calculator---python
+# Calculator - Python
 # Python Calculator
 
 A beginner-friendly calculator project developed using Python. It performs basic arithmetic operations and demonstrates fundamental programming concepts.
